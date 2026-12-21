@@ -54,7 +54,7 @@
 ### `> contact`
 
 - GitHub: [@ba6yboy](https://github.com/ba6yboy)
-- Email: [ch.andrey.14@gmail.com]
-- Telegram: [@ba6yboi]
+- Email: ch.andrey.14@gmail.com
+- Telegram: t.me/ba6yboi
 
 <p align="center"><sub>// built with clean code_</sub></p>
